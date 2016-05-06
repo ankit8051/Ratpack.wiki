@@ -1,0 +1,1 @@
+This project having issue with Chinese characters. 
